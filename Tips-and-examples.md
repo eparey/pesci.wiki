@@ -24,7 +24,7 @@ The default is to attempt to maximize 1-1 cell cluster matches on the diagonal, 
 pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv.gz --clusters1 data/Cragig_cell_id.tsv --clusters2 data/Procro_cell_id.tsv --ortho_pairs data/orthologous_pairs_Procro-Cragig.txt
 ```
 
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrix_default.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrix_default.png)
 
 ### Reordering the rows and columns with --reorder
 
