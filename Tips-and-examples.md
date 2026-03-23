@@ -36,7 +36,7 @@ The option `--reorder` accepts the following arguments to reorder rows and colum
 pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv.gz --clusters1 data/Cragig_cell_id.tsv --clusters2 data/Procro_cell_id.tsv --ortho_pairs data/orthologous_pairs_Procro-Cragig.txt --reorder Clust
 ```
 
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrix_clust.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrix_clust.png)
 
 #### Alpha
 
@@ -44,7 +44,7 @@ pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv
 pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv.gz --clusters1 data/Cragig_cell_id.tsv --clusters2 data/Procro_cell_id.tsv --ortho_pairs data/orthologous_pairs_Procro-Cragig.txt --reorder None
 ```
 
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrix_none.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrix_none.png)
 
 
 ### Ordering by broad annotation
@@ -55,7 +55,7 @@ Alternatively, if broad annotation are supplied in addition to the cell cluster 
 pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv.gz --clusters1 data/Cragig_cell_id.tsv --clusters2 data/Procro_cell_id.tsv --ortho_pairs data/orthologous_pairs_Procro-Cragig.txt --colbroad broad
 ```
 
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrix_broad.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrix_broad.png)
 
 
 ### Adding species labels
@@ -66,7 +66,7 @@ Providing species labels to -l1 and -l2 is not only useful to trace the output f
 pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv.gz --clusters1 data/Cragig_cell_id.tsv --clusters2 data/Procro_cell_id.tsv --ortho_pairs data/orthologous_pairs_Procro-Cragig.txt --colbroad broad -l1 Oyster-larva -l2 Flatworm-larva
 ```
 
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrix_broad_wnames.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrix_broad_wnames.png)
 
 
 ### Color palette
@@ -77,7 +77,7 @@ The continuous color palette used for the heatmap can be changed useing the `--s
 pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv.gz --clusters1 data/Cragig_cell_id.tsv --clusters2 data/Procro_cell_id.tsv --ortho_pairs data/orthologous_pairs_Procro-Cragig.txt --colbroad broad -l1 Oyster-larva -l2 Flatworm-larva --seaborn_cmap Blues
 ```
 
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrix_broad_wnames_cmap.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrix_broad_wnames_cmap.png)
 
 ### Advanced 
 
@@ -128,7 +128,7 @@ These options take one or several string of characters, comma-separated, excludi
 	```
 	pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv.gz --clusters1 data/Cragig_cell_id.tsv --clusters2 data/Procro_cell_id.tsv --ortho_pairs data/orthologous_pairs_Procro-Cragig.txt --filter_out 'Unk' --colbroad broad -l1 Oyster-larva -l2 Flatworm-larva
 	```
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrixUnk.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrixUnk.png)
 
 
 - Example 2: filtering out all clusters starting with "Unk,1,6,8,9" in species2:
@@ -137,7 +137,7 @@ These options take one or several string of characters, comma-separated, excludi
 	pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv.gz --clusters1 data/Cragig_cell_id.tsv --clusters2 data/Procro_cell_id.tsv --ortho_pairs data/orthologous_pairs_Procro-Cragig.txt --filter_out2 'Unk,1,6,8,9' --colbroad broad -l1 Oyster-larva -l2 Flatworm-larva
 	```
 
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrixfilttflat.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrixfilttflat.png)
 
 
 ## Focusing on a subset of the cell clusters
@@ -152,7 +152,7 @@ To test the ability of pesci to match cell subtypes across species, we applied i
 pesci --matrix1 GSE237202_Cow_count_mat.csv --matrix2 GSE237203_Ferret_count_mat.csv.gz --clusters1 Cow_OTBC.csv --clusters2 Ferret_OTBC.csv -g Cow_Ferret.tsv --keep_only o -l1 Cow -l2 Ferret --colclust type   --cores 4 --seaborn_cmap 'RdPu'
 ```
 
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrix_cowferret.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrix_cowferret.png)
 
 
 Here, we used pesci default heatmap which arranges rows and columns to show best matches on the diagonal: this recovers a match for all shared orthologous cell types across the two species (note that the ferret does not have cell clusters corresponding to cow oBC1a, oBC5c, oBC5d).
@@ -162,7 +162,7 @@ By increasing the `--marker_specificity` parameter to increase the contribution 
 ```
 pesci --matrix1 GSE237202_Cow_count_mat.csv --matrix2 GSE237203_Ferret_count_mat.csv.gz --clusters1 Cow_OTBC.csv --clusters2 Ferret_OTBC.csv -g Cow_Ferret.tsv --keep_only o -l1 Cow -l2 Ferret --colclust type   --cores 4 --seaborn_cmap 'RdPu' --marker_specificity 0.6
 ```
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrix_cowferret0.6.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrix_cowferret0.6.png)
 
 
 The default `--marker_specificity` parameter is set to 0.5, increasing the contribution of genes expressed higher in a cell type than its median expression across all clusters (and > 60th percentile expression across all clusters for `--marker_specificity 0.6`). Increasing this parameter can be beneficial to discriminate between closely-related cell-subtypes.
@@ -185,5 +185,5 @@ With the the `--within_species` option, pesci can be run to compare two single-c
 pesci --matrix1 FlyCellAtlas_adult_trachea_sparse.h5ad  --matrix2 FlyCellAtlas_adult_proboscis_sparse.h5ad  --clusters1 'annotation' --clusters2 'annotation' -o pesci_fly --within_species --filter_out 'male,ovary' --seaborn_cmap Purples -l1 "Adult-Fly-Trachea" -l2 "Adult-Fly-Proboscis"
 ```
 
-![pesci fig](https://github.com/eparey/pesci/blob/main/wiki/img/matrix_fly.png)
+![pesci fig](https://github.com/eparey/pesci/wiki/img/matrix_fly.png)
 
