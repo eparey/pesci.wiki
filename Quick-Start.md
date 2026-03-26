@@ -11,6 +11,35 @@ This page provides installation instructions and a description of all available 
 
 ## Installation
 
+- With conda (my conda channel for now, will push to bioconda at publication):
+  
+  `conda install -c conda-forge -c eparey pesci`
+  
+  Alternatively, to install in a specific environment (recommended):
+
+  `conda create -n pesci_env -c conda-forge -c eparey pesci`
+
+  **Mac Apple Silicon Setup** - to ensure compatibility, create the environment using the osx-64 platform:
+
+  `conda create -n pesci_env -c conda-forge -c eparey pesci --platform osx-64`
+
+- With pip **[recommended on Windows]** (testpypi for now, will push to pypi at publication):
+
+	`pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pesci`
+
+  Alternatively, to install in a specific environment (recommended):
+
+	`conda create -n pesci_env python=3.9 && conda activate pesci_env && pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple pesci`
+
+
+ - From source:
+   
+   `git clone git@github.com:eparey/pesci.git && cd pesci`
+   
+	`conda create -n pesci_env python=3.9 && conda activate pesci_env`
+
+	`pip install . -I`
+
 ## Minimal Command-line Examples
 
 Below are minimal examples to run pesci, each showcasing different accepted formats for input single-cell expression datasets. The corresponding data files are available as examples in the `data/` directory.
