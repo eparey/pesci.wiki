@@ -163,7 +163,8 @@ In this section, we describe the different accepted single-cell expression data 
 
 	# Write the cell-to-cluster annotation 
 	#(replacing 'cluster_labels' by the name of the meta.data column containing clusters info if different, e.g 'seurat_clusters')
-	write.table(mySeuratObj$cluster_labels, file="Cragig_cell_clusters.tsv", sep="\t", row.names=TRUE, col.names=FALSE, quote=FALSE)
+        clus_data <- data.frame(barcode = names(mySeuratObj$clusters_labels), cluster_name = mySeuratObj$clusters_labels)
+	write.table(clus_data, file="data/Cragig_cell_clusters.tsv", sep="\t", row.names=FALSE, col.names=TRUE, quote=FALSE)
 	```
 
 	- Optional: renaming genes with a species prefix if necessary for uniqueness and/or consistency with the orthology file:
