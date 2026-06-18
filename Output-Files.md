@@ -26,7 +26,7 @@ pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv
 
 The heatmap figure is saved in `output_pesci_larva/Oyster-larva-Flatworm-larva_correlation_scores_matrix.pdf`. The default format for the output figure is a pdf, but it can be changed to svg or png using the `--format` (short `-f`) option (e.g. `--format png`). 
 
-For a description of all available heatmap figure customization options, please see illustrated examples presented in the [Tips and Example Gallery](https://github.com/eparey/pesci/blob/main/wiki/Tips-and-Examples.md#customizing-the-output-figure). 
+For a description of all available heatmap figure customization options, please see illustrated examples presented in the [Tips and Example Gallery](https://github.com/eparey/pesci/wiki/Tips-and-Examples#customizing-the-output-figure). 
 
 ## Heatmap Raw Data File
 
