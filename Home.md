@@ -6,4 +6,4 @@ Welcome to Pesci wiki!
 
 * For a description of outputs, go to [Understanding Output files](https://github.com/eparey/pesci/wiki/Output-Files).
 
-* For illustrated examples of different use cases and command-line options, go to [Tips and Example Gallery](https://github.com/eparey/pesci/wiki/Tips-and-Examples.md).
+* For illustrated examples of different use cases and command-line options, go to [Tips and Example Gallery](https://github.com/eparey/pesci/wiki/Tips-and-examples).
