@@ -24,7 +24,9 @@ pesci --matrix1 data/Cragig_matrix_EM.tsv.gz --matrix2 data/Procro_matrix_EM.tsv
 
 ## Heatmap Figure
 
-The heatmap figure is saved in `output_pesci_larva/Oyster-larva-Flatworm-larva_correlation_scores_matrix.pdf`. The default format for the output figure is a pdf, but it can be changed to svg or png using the `--format` (short `-f`) option (e.g. `--format png`). 
+The heatmap figure is saved in `output_pesci_larva/Oyster-larva-Flatworm-larva_correlation_scores_matrix.pdf`. The default format for the output figure is a pdf, but it can be changed to svg or png using the `--format` (short `-f`) option (e.g. `--format png`).
+
+For cell cluster matches for which Pesci displays a warning on the heatmap (exclamation mark) due to a low number of detected co-expressed marker pairs, it is often useful to examine markers genes reported in the "Co-expressed Marker Genes Table" (see corresponding section below).
 
 For a description of all available heatmap figure customization options, please see illustrated examples presented in the [Tips and Example Gallery](https://github.com/eparey/pesci/wiki/Tips-and-Examples#customizing-the-output-figure). 
 
@@ -38,7 +40,9 @@ The list of co-expressed marker genes driving expression similarity scores is re
 
 This is is a tab-separated file with 8 columns, where each row reports a pair of conserved orthologous gene marker. The 8 columns are as follows: Cell_cluster_dataset1 , Cell_cluster_dataset2, Orthologous_marker_Gene_dataset1, Orthologous_marker_Gene_dataset2, Orthologous_Marker_Gene_expression_dataset1 (fold-change), Orthologous_Marker_Gene_expression_dataset2 (fold-change), Expression_co-correlation_score (EC_score), Ortholog_1-1 (yes/no).
 
-By default, marker genes are defined as having fold_change > 1.5 (fold change defined as the expression in cluster of interest over the median of expression across all clusters). This definition can be customized using the options `--min_fc` and `--marker_specificity`. For instance, `--marker_specificity 0.6` will compute fold_change over the 60th percentile of expression across all clusters (instead of expression over the median) and `--min_fc 2` will report only conserved markers with a fold-change > 2 in both datasets. While '`--min_fc` only impact markers reported in the co_expression table, `--marker_specificity` impacts both reported markers and resulting expression similarity scores. 
+By default, marker genes are defined as having fold_change > 1.5 (fold change defined as the expression in cluster of interest over the median of expression across all clusters). This definition can be customized using the options `--min_fc` and `--marker_specificity`. For instance, `--marker_specificity 0.6` will compute fold_change over the 60th percentile of expression across all clusters (instead of expression over the median) and `--min_fc 2` will report only conserved markers with a fold-change > 2 in both datasets. While '`--min_fc` only impact markers reported in the co_expression table, `--marker_specificity` impacts both reported markers and resulting cluster expression similarity scores. 
+
+To go further into investigating co-expressed marker gene pairs, it might also be relevant to perform single-cell differential expression tests (for instance in seurat or scanpy) in each species to verify whether reported marker genes are statistically supported as markers in each species. Pesci takes a comprehensive approach to report marker genes pairs contributing to cell cluster matches, allowing for detailed a posteriori inspection.
 
 The EC_score ranges between 0 and 1 and corresponds to the expression co-correlation of the orthologous gene pair.
 
