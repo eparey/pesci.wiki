@@ -10,7 +10,7 @@ This page presents useful tips and illustrated examples of different potential u
 5. [Focusing on a subset of the cell clusters](#focusing-on-a-subset-of-the-cell-clusters)
 6. [Using metacells](#using-metacells)
 7. [Comparing organs within a single species](#comparing-organs-within-a-single-species)
-8. [Summarising pairwise comparisons with hierarchical clustering](#summarising-pairwise-comparisons)
+8. [Summarising pairwise comparisons with hierarchical clustering](#summarising-pairwise-comparisons-with-hierarchical-clustering)
 
 
 ## Customizing the output figure
