@@ -10,6 +10,7 @@ This page presents useful tips and illustrated examples of different potential u
 5. [Focusing on a subset of the cell clusters](#focusing-on-a-subset-of-the-cell-clusters)
 6. [Using metacells](#using-metacells)
 7. [Comparing organs within a single species](#comparing-organs-within-a-single-species)
+8. [Summarising pairwise comparisons with hierarchical clustering](#summarising-pairwise-comparisons)
 
 
 ## Customizing the output figure
@@ -187,3 +188,15 @@ pesci --matrix1 FlyCellAtlas_adult_trachea_sparse.h5ad  --matrix2 FlyCellAtlas_a
 
 ![pesci fig](https://github.com/eparey/pesci/wiki/img/matrix_fly.png)
 
+## Summarising pairwise comparisons with hierarchical clustering
+
+After several pesci run (must include self-comparisons!), see example data in `data/placozoa_peptidergic/`
+
+
+
+Recommendation: Ensuring the topology is robust to different parameters, in particular for specific subset recommend subsetting and setting (specificity 0.6 - 0.75). For broad, default ok.
+
+```
+pesci upgma -o data/placozoa_peptidergic --jobname 'p_peptidergic'
+```
+![pesci fig](https://github.com/eparey/pesci/wiki/img/upgma_peptidergic_cells.png)
