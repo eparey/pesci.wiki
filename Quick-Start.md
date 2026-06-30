@@ -4,7 +4,7 @@ This page provides installation instructions and a description of all available 
 
 For more details on input and output files, including R code to prepare input files from Seurat objects, please see [Help With Input Files](https://github.com/eparey/pesci/wiki/Input-Files) and [Understanding Output files](https://github.com/eparey/pesci/wiki/Output-Files). For examples illustrating specific options, tips and advanced use-cases, please see [Tips and Example Gallery](https://github.com/eparey/pesci//wiki/Tips-and-Examples).
 
-For summarising multiple Pesci pairwise comparisons using hierarchical clustering, please see [Placozoa UPGMA Example](https://github.com/eparey/pesci//wiki/Tips-and-Examples#Summarising-pairwise-comparisons)
+For summarising multiple Pesci pairwise comparisons using hierarchical clustering, please see the [UPGMA Example](https://github.com/eparey/pesci//wiki/Tips-and-Examples#Summarising-pairwise-comparisons).
 
 ## Table of Content
 
