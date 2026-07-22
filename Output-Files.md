@@ -64,7 +64,9 @@ Oyster-larva|Unk-Apical	Flatworm-larva|Rha-2	Cragig_G2172	Procro_g24985	1.817359
 
 ## Log file
 
-Pesci automatically saves all log printed to screen to a file. This logfile contains useful information regarding a pesci run, including the exact command used, the pesci version as well as the number of retained cells, cluster and orthologous genes. By default, the logfile is saved to `pesci.log` inside the output folder (i.e. `output_pesci_larva/pesci.log` in this example).
+Pesci automatically saves all logs printed to screen to a file. This logfile contains useful information regarding a pesci run, including the exact command used, the pesci version as well as the number of retained cells, clusters and orthologous genes. By default, the logfile is saved to `pesci.log` inside the output folder (i.e. `output_pesci_larva/pesci.log` in this example).
+
+Pesci automatically applies Otsu thresholding to the resulting cell cluster matches and reports optimised thresholds for (i) expression similarity scores and (ii) numbers of shared markers at the end of the logfile. These values identify cell cluster matches that are strongly above background noise.
 
 > [!NOTE]
 > If several pesci commands are run using the same output folder, the log will be appended to the existing logfile in that folder. This can be overridden by specifying a custom logfile location using `--logfile`, for example `--logfile mypath/pesci_logfile.log`. 
