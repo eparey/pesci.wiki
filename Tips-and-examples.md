@@ -190,11 +190,11 @@ pesci --matrix1 FlyCellAtlas_adult_trachea_sparse.h5ad  --matrix2 FlyCellAtlas_a
 
 ## Summarising pairwise comparisons with hierarchical clustering
 
-After several pesci run (must include self-comparisons!), see example data in `data/placozoa_peptidergic/`
+We provide `pesci upgma`, a Pesci sub-command designed to summarise multiple pairwise comparisons using hierarchical clustering. `pesci upgma` can be executed directly by providing the Pesci output folder containing the pairwise comparisons to be summarised. This requires that (i) all pairwise comparisons to consider (and only these) are saved to the same Pesci output folder, (ii) these comparisons include all self-comparisons and (iii) Pesci's dataset label arguments (`--labels1`/`-l1` and `--labels2`/`-l2`) are used to distinctly and consistently identify each dataset. For reference, example data is provided in `data/placozoa_peptidergic/`.
 
+It is important to note that each Pesci pairwise comparison is run using a specific, optimised set of orthologous gene pairs to maximise signal. As such, traditional bootstrapping approaches to assess clustering robustness cannot be performed. We recommend verifying how clustering varies under different parameter settings. In particular, depending on dataset granularity (whole-atlas vs tissue or cell subtypes), we recommend utilising tailored marker specificity parameters. In our hands, the default specificity (`--marker_specificity 0.5`) is suitable for broad cell types (whole-atlas). For more specific cell types, we recommend setting the specificity between 0.6 and 0.75 to capture the more specific markers that distinguish closely related cell types.
 
-
-Recommendation: Ensuring the topology is robust to different parameters, in particular for specific subset recommend subsetting and setting (specificity 0.6 - 0.75). For broad, default ok.
+`pesci upgma` can be run using the provided example data for placozoan peptidergic cells in `data/placozoa_peptidergic`:
 
 ```
 pesci upgma -o data/placozoa_peptidergic --jobname 'p_peptidergic'
